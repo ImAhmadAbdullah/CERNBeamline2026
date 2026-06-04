@@ -1,0 +1,16 @@
+{
+    "configurations": [
+        {
+            "name": "Geant4 Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/Program Files/Geant4-11.4/include/Geant4"
+            ],
+            "defines": [],
+            "compilerPath": "cl.exe",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-msvc-x64"
+        }
+    ],
+    "version": 4
+}
